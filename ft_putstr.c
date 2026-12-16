@@ -6,7 +6,7 @@
 /*   By: amerghic <amine.merghich@student.42.be>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 18:09:16 by amerghic          #+#    #+#             */
-/*   Updated: 2026/12/16 18:30:45 by amerghic         ###   ########.fr       */
+/*   Updated: 2026/12/16 18:31:52 by amerghic         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,7 +30,7 @@ int	ft_putstr(char *s)
 
 	if (s == NULL)
 	{
-		write(1, "(null)", 4);
+		write(1, "(null)", 6);
 		return (6);
 	}
 	length = ft_strlen(s);
