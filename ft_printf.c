@@ -27,7 +27,7 @@ static int	ft_format(char c, va_list args)
 	if (c == 'X')
 		return (ft_puthex(va_arg(args, unsigned int), 1));
 	if (c == 'p')
-		return(ft_putptr(va_arg(args, void *)));
+		return (ft_putptr(va_arg(args, void *)));
 	return (0);
 }
 
