@@ -6,7 +6,7 @@
 /*   By: amerghic <amine.merghich@student.42.be>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 19:44:04 by amerghic          #+#    #+#             */
-/*   Updated: 2026/12/16 20:33:14 by amerghic         ###   ########.fr       */
+/*   Updated: 2026/12/16 20:43:58 by amerghic         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,6 +26,8 @@ static int	ft_format(char c, va_list args)
 		return (ft_puthex(va_arg(args, unsigned int), 0));
 	if (c == 'X')
 		return (ft_puthex(va_arg(args, unsigned int), 1));
+	if (c == 'p')
+		return(ft_putptr(va_arg(args, void *)));
 	return (0);
 }
 
