@@ -6,11 +6,11 @@
 #    By: amerghic <amine.merghich@student.42.be>    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/16 20:49:03 by amerghic          #+#    #+#              #
-#    Updated: 2026/12/16 20:49:10 by amerghic         ###   ########.fr        #
+#    Updated: 2026/12/17 00:15:50 by amerghic         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-# NAME	= libftprintf.a
+NAME	= libftprintf.a
 
 CC		= cc
 CFLAGS	= -Wall -Wextra -Werror

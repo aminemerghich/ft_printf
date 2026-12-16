@@ -6,9 +6,11 @@
 /*   By: amerghic <amine.merghich@student.42.be>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 19:44:04 by amerghic          #+#    #+#             */
-/*   Updated: 2026/12/16 20:43:58 by amerghic         ###   ########.fr       */
+/*   Updated: 2026/12/17 00:18:16 by amerghic         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "ft_printf.h"
 
 static int	ft_format(char c, va_list args)
 {
