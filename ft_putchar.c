@@ -6,13 +6,12 @@
 /*   By: amerghic <amine.merghich@student.42.be>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 18:02:44 by amerghic          #+#    #+#             */
-/*   Updated: 2026/12/16 18:04:13 by amerghic         ###   ########.fr       */
+/*   Updated: 2026/12/16 18:06:21 by amerghic         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int ft_putchar(char c)
+int	ft_putchar(char c)
 {
 	write(1, &c, 1);
-	return (c);
+	return (1);
 }
-
